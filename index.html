@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcador de Tenis</title>
+</head>
+
+<body>
+    <main>
+        <h1>Marcador de Tenis</h1>
+
+        <!-- Nombres opcionales de los jugadores -->
+        <section aria-label="Configuración de jugadores">
+            <div>
+                <label for="input-nombre-j1">Jugador 1:</label>
+                <input type="text" id="input-nombre-j1" placeholder="Jugador 1" />
+            </div>
+
+            <div>
+                <label for="input-nombre-j2">Jugador 2:</label>
+                <input type="text" id="input-nombre-j2" placeholder="Jugador 2" />
+            </div>
+
+            <button type="button" id="btn-aplicar-nombres">Actualizar nombres</button>
+        </section>
+
+        <hr />
+
+        <!-- Marcador principal -->
+        <section aria-label="Tabla de puntuación">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jugador</th>
+                        <th>Sets</th>
+                        <th>Juegos (Games)</th>
+                        <th>Puntos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td id="nombre-j1">Jugador 1</td>
+                        <td id="sets-j1">0</td>
+                        <td id="juegos-j1">0</td>
+                        <td id="puntos-j1">0</td>
+                    </tr>
+                    <tr>
+                        <td id="nombre-j2">Jugador 2</td>
+                        <td id="sets-j2">0</td>
+                        <td id="juegos-j2">0</td>
+                        <td id="puntos-j2">0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Mensaje de estado del partido (Deuce, Ventaja, Ganador, etc.) -->
+            <p id="estado-partido">Partido en curso</p>
+        </section>
+
+        <!-- Controles del partido -->
+        <section aria-label="Controles">
+            <button type="button" id="btn-punto-j1">+ Punto Jugador 1</button>
+            <button type="button" id="btn-punto-j2">+ Punto Jugador 2</button>
+            <button type="button" id="btn-reiniciar">Reiniciar partido</button>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
