@@ -1,11 +1,10 @@
 :root {
-    --azul-noche: #14213D;
-    --verde-ruta: #1E7A4F;
-    --naranja-pedal: #F39A2B;
-    --crema: #FAF6EF;
-    --gris-asfalto: #5B6470;
-    --amarillo-farol: #FACC15;
-    --blanco: #FFFFFF;
+    --negro: #121212;
+    --gris: #5e5e5e;
+    --gris-claro: #d6d1c7;
+    --dorado: #c9a227;
+    --rojo: #b3262e;
+    --beige: #f3ead9;
     --font-heading: "Montserrat", "Helvetica Neue", Arial, sans-serif;
     --font-body: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -22,8 +21,8 @@ body {
     align-items: center;
     justify-content: center;
     padding: 2rem 1rem;
-    background-color: var(--crema);
-    color: var(--azul-noche);
+    background-color: var(--beige);
+    color: var(--negro);
     font-family: var(--font-body);
     line-height: 1.5;
 }
@@ -34,18 +33,18 @@ body {
 }
 
 .scoreboard-card {
-    background-color: var(--blanco);
-    border: 2px solid rgba(20, 33, 61, 0.14);
+    background-color: #ffffff;
+    border: 2px solid var(--gris-claro);
     border-radius: 1.25rem;
     overflow: hidden;
-    box-shadow: 0 12px 30px rgba(20, 33, 61, 0.08);
+    box-shadow: 0 12px 30px rgba(18, 18, 18, 0.12);
 }
 
 .card-header {
-    background-color: var(--azul-noche);
-    color: var(--crema);
+    background-color: var(--negro);
+    color: var(--beige);
     padding: 1.5rem 1.75rem;
-    border-bottom: 3px solid var(--naranja-pedal);
+    border-bottom: 3px solid var(--dorado);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -58,12 +57,13 @@ body {
     font-size: clamp(1.5rem, 3vw, 2rem);
     font-weight: 800;
     letter-spacing: -0.02em;
+    color: var(--beige);
 }
 
 .badge-cancha {
-    background-color: rgba(250, 204, 21, 0.18);
-    color: var(--amarillo-farol);
-    border: 1px solid rgba(250, 204, 21, 0.45);
+    background-color: rgba(201, 162, 39, 0.16);
+    color: var(--dorado);
+    border: 1px solid var(--dorado);
     font-family: var(--font-heading);
     font-size: 0.78rem;
     font-weight: 700;
@@ -85,10 +85,10 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1rem;
     align-items: end;
-    background-color: var(--crema);
+    background-color: var(--beige);
     padding: 1rem 1.15rem;
     border-radius: 0.9rem;
-    border: 1px solid rgba(91, 100, 112, 0.22);
+    border: 1px solid var(--gris-claro);
 }
 
 .field-group {
@@ -101,42 +101,42 @@ body {
     font-family: var(--font-heading);
     font-size: 0.85rem;
     font-weight: 700;
-    color: var(--azul-noche);
+    color: var(--negro);
 }
 
 .field-group input {
     width: 100%;
     padding: 0.55rem 0.75rem;
     border-radius: 0.6rem;
-    border: 1px solid rgba(91, 100, 112, 0.4);
-    background-color: var(--blanco);
-    color: var(--azul-noche);
+    border: 1px solid var(--gris);
+    background-color: #ffffff;
+    color: var(--negro);
     font-family: var(--font-body);
     font-size: 0.95rem;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .field-group input::placeholder {
-    color: var(--gris-asfalto);
-    opacity: 0.75;
+    color: var(--gris);
+    opacity: 0.8;
 }
 
 .field-group input:focus-visible {
     outline: none;
-    border-color: var(--verde-ruta);
-    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.45);
+    border-color: var(--dorado);
+    box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.35);
 }
 
 .divider {
     border: none;
-    border-top: 1px solid rgba(91, 100, 112, 0.2);
+    border-top: 1px solid var(--gris-claro);
 }
 
 .table-wrap {
     width: 100%;
     overflow-x: auto;
     border-radius: 0.85rem;
-    border: 1px solid rgba(20, 33, 61, 0.14);
+    border: 1px solid var(--gris-claro);
 }
 
 table {
@@ -146,8 +146,8 @@ table {
 }
 
 thead {
-    background-color: var(--azul-noche);
-    color: var(--crema);
+    background-color: var(--negro);
+    color: var(--beige);
     font-family: var(--font-heading);
     font-size: 0.85rem;
 }
@@ -155,7 +155,7 @@ thead {
 th,
 td {
     padding: 0.8rem 1rem;
-    border-bottom: 1px solid rgba(91, 100, 112, 0.16);
+    border-bottom: 1px solid var(--gris-claro);
 }
 
 tbody tr:last-child td {
@@ -163,32 +163,35 @@ tbody tr:last-child td {
 }
 
 tbody tr:nth-child(even) {
-    background-color: rgba(250, 246, 239, 0.65);
+    background-color: var(--beige);
 }
 
 td:first-child {
     font-family: var(--font-heading);
     font-weight: 700;
-    color: var(--azul-noche);
+    color: var(--negro);
 }
 
 td:not(:first-child) {
     font-family: var(--font-heading);
     font-weight: 700;
     font-size: 1.05rem;
-    color: var(--verde-ruta);
+    color: var(--rojo);
 }
 
 .match-status {
     margin-top: 0.9rem;
     padding: 0.75rem 1rem;
     border-radius: 0.75rem;
-    background-color: rgba(250, 204, 21, 0.22);
-    border-left: 4px solid var(--naranja-pedal);
+    background-color: var(--beige);
+    border-left: 4px solid var(--dorado);
+    border-top: 1px solid var(--gris-claro);
+    border-right: 1px solid var(--gris-claro);
+    border-bottom: 1px solid var(--gris-claro);
     font-family: var(--font-heading);
     font-size: 0.95rem;
     font-weight: 700;
-    color: var(--azul-noche);
+    color: var(--negro);
     text-align: center;
 }
 
@@ -224,38 +227,40 @@ button:hover {
 
 button:focus-visible {
     outline: none;
-    box-shadow: 0 0 0 4px var(--amarillo-farol);
+    box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.45);
 }
 
 #btn-aplicar-nombres {
-    background-color: var(--azul-noche);
-    color: var(--crema);
+    background-color: var(--negro);
+    color: var(--beige);
+    border: 1px solid var(--dorado);
     height: fit-content;
 }
 
 #btn-aplicar-nombres:hover {
-    background-color: var(--gris-asfalto);
+    background-color: var(--gris);
+    color: #ffffff;
 }
 
 #btn-punto-j1,
 #btn-punto-j2 {
-    background-color: var(--verde-ruta);
-    color: var(--crema);
+    background-color: var(--rojo);
+    color: #ffffff;
 }
 
 #btn-punto-j1:hover,
 #btn-punto-j2:hover {
-    background-color: var(--naranja-pedal);
-    color: var(--azul-noche);
+    background-color: var(--dorado);
+    color: var(--negro);
 }
 
 #btn-reiniciar {
-    background-color: var(--crema);
-    color: var(--azul-noche);
-    border: 2px solid var(--naranja-pedal);
+    background-color: var(--beige);
+    color: var(--negro);
+    border: 2px solid var(--dorado);
 }
 
 #btn-reiniciar:hover {
-    background-color: var(--naranja-pedal);
-    color: var(--azul-noche);
+    background-color: var(--dorado);
+    color: var(--negro);
 }
